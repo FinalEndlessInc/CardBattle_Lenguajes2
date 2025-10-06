@@ -1,0 +1,28 @@
+C:\Users\ashby\Desktop\Universidad\Semestre 5\Lenguajes 2\Unidad 2\CardBattle\CardBattle\bin\Debug\net8.0\CardBattle.exe
+C:\Users\ashby\Desktop\Universidad\Semestre 5\Lenguajes 2\Unidad 2\CardBattle\CardBattle\bin\Debug\net8.0\CardBattle.deps.json
+C:\Users\ashby\Desktop\Universidad\Semestre 5\Lenguajes 2\Unidad 2\CardBattle\CardBattle\bin\Debug\net8.0\CardBattle.runtimeconfig.json
+C:\Users\ashby\Desktop\Universidad\Semestre 5\Lenguajes 2\Unidad 2\CardBattle\CardBattle\bin\Debug\net8.0\CardBattle.dll
+C:\Users\ashby\Desktop\Universidad\Semestre 5\Lenguajes 2\Unidad 2\CardBattle\CardBattle\bin\Debug\net8.0\CardBattle.pdb
+C:\Users\ashby\Desktop\Universidad\Semestre 5\Lenguajes 2\Unidad 2\CardBattle\CardBattle\obj\Debug\net8.0\CardBattle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ashby\Desktop\Universidad\Semestre 5\Lenguajes 2\Unidad 2\CardBattle\CardBattle\obj\Debug\net8.0\CardBattle.AssemblyInfoInputs.cache
+C:\Users\ashby\Desktop\Universidad\Semestre 5\Lenguajes 2\Unidad 2\CardBattle\CardBattle\obj\Debug\net8.0\CardBattle.AssemblyInfo.cs
+C:\Users\ashby\Desktop\Universidad\Semestre 5\Lenguajes 2\Unidad 2\CardBattle\CardBattle\obj\Debug\net8.0\CardBattle.csproj.CoreCompileInputs.cache
+C:\Users\ashby\Desktop\Universidad\Semestre 5\Lenguajes 2\Unidad 2\CardBattle\CardBattle\obj\Debug\net8.0\CardBattle.dll
+C:\Users\ashby\Desktop\Universidad\Semestre 5\Lenguajes 2\Unidad 2\CardBattle\CardBattle\obj\Debug\net8.0\refint\CardBattle.dll
+C:\Users\ashby\Desktop\Universidad\Semestre 5\Lenguajes 2\Unidad 2\CardBattle\CardBattle\obj\Debug\net8.0\CardBattle.pdb
+C:\Users\ashby\Desktop\Universidad\Semestre 5\Lenguajes 2\Unidad 2\CardBattle\CardBattle\obj\Debug\net8.0\CardBattle.genruntimeconfig.cache
+C:\Users\ashby\Desktop\Universidad\Semestre 5\Lenguajes 2\Unidad 2\CardBattle\CardBattle\obj\Debug\net8.0\ref\CardBattle.dll
+C:\Users\HP\Downloads\CardBattle\CardBattle\bin\Debug\net8.0\CardBattle.exe
+C:\Users\HP\Downloads\CardBattle\CardBattle\bin\Debug\net8.0\CardBattle.deps.json
+C:\Users\HP\Downloads\CardBattle\CardBattle\bin\Debug\net8.0\CardBattle.runtimeconfig.json
+C:\Users\HP\Downloads\CardBattle\CardBattle\bin\Debug\net8.0\CardBattle.dll
+C:\Users\HP\Downloads\CardBattle\CardBattle\bin\Debug\net8.0\CardBattle.pdb
+C:\Users\HP\Downloads\CardBattle\CardBattle\obj\Debug\net8.0\CardBattle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Downloads\CardBattle\CardBattle\obj\Debug\net8.0\CardBattle.AssemblyInfoInputs.cache
+C:\Users\HP\Downloads\CardBattle\CardBattle\obj\Debug\net8.0\CardBattle.AssemblyInfo.cs
+C:\Users\HP\Downloads\CardBattle\CardBattle\obj\Debug\net8.0\CardBattle.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\CardBattle\CardBattle\obj\Debug\net8.0\CardBattle.dll
+C:\Users\HP\Downloads\CardBattle\CardBattle\obj\Debug\net8.0\refint\CardBattle.dll
+C:\Users\HP\Downloads\CardBattle\CardBattle\obj\Debug\net8.0\CardBattle.pdb
+C:\Users\HP\Downloads\CardBattle\CardBattle\obj\Debug\net8.0\CardBattle.genruntimeconfig.cache
+C:\Users\HP\Downloads\CardBattle\CardBattle\obj\Debug\net8.0\ref\CardBattle.dll
