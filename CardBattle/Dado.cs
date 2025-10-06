@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace CardBattle
 {
-    //Dado hyper mega y sumer mamamlon By: Ashby 
+    //Dado hyper mega y super mamamlon By: Ashby 
     public class Dado
     {
         public Dado() { 

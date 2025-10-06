@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CardBattle")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9e8fc799bc254f71e521b8963265b7a1f2c92422")]
 [assembly: System.Reflection.AssemblyProductAttribute("CardBattle")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CardBattle")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

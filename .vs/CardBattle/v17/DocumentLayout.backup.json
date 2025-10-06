@@ -52,7 +52,7 @@
               "RelativeDocumentMoniker": "CardBattle\\Juego.cs",
               "ToolTip": "C:\\Users\\HP\\Downloads\\CardBattle\\CardBattle\\Juego.cs",
               "RelativeToolTip": "CardBattle\\Juego.cs",
-              "ViewState": "AgIAAE8AAAAAAAAAAADwv2AAAAAuAAAAAAAAAA==",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAswKIAAABgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-05T18:09:02.895Z",
               "EditorCaption": ""
@@ -67,8 +67,7 @@
               "RelativeToolTip": "CardBattle\\CristalElemental.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T18:03:31.572Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-05T18:03:31.572Z"
             },
             {
               "$type": "Document",
@@ -80,8 +79,7 @@
               "RelativeToolTip": "CardBattle\\CartaCriatura.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T18:02:43.9Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-05T18:02:43.9Z"
             },
             {
               "$type": "Document",
@@ -91,10 +89,9 @@
               "RelativeDocumentMoniker": "CardBattle\\Carta.cs",
               "ToolTip": "C:\\Users\\HP\\Downloads\\CardBattle\\CardBattle\\Carta.cs",
               "RelativeToolTip": "CardBattle\\Carta.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAAwAwAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAABQAAAAAAAAAAAA7wAwAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T17:58:53.609Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-05T17:58:53.609Z"
             },
             {
               "$type": "Document",
@@ -106,8 +103,7 @@
               "RelativeToolTip": "CardBattle\\Jugador.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAAAzwH4AAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T00:45:24.563Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-05T00:45:24.563Z"
             },
             {
               "$type": "Document",
@@ -117,10 +113,9 @@
               "RelativeDocumentMoniker": "CardBattle\\Dado.cs",
               "ToolTip": "C:\\Users\\HP\\Downloads\\CardBattle\\CardBattle\\Dado.cs",
               "RelativeToolTip": "CardBattle\\Dado.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAASAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-05T00:29:05.107Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-05T00:29:05.107Z"
             },
             {
               "$type": "Document",
@@ -132,8 +127,7 @@
               "RelativeToolTip": "CardBattle\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-03T19:53:34.574Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-03T19:53:34.574Z"
             }
           ]
         }

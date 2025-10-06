@@ -12,7 +12,7 @@ namespace CardBattle
         public Jugador Jugador1 { get; private set; }
         public Jugador Jugador2 { get; private set; }
 
-        Random dado = new Random();
+        Dado dado = new Dado();
         public int rondas = 0;
         public int puntosJ2;
 
@@ -82,11 +82,9 @@ namespace CardBattle
             Jugador1.ataque_total = 0; Jugador1.defensa_total = 0;
             Jugador2.ataque_total = 0; Jugador2.defensa_total = 0;
             Console.WriteLine($"== Turno de {Jugador1.Nombre} ==");
-            if (Turno(Jugador1, rondas) == false)
-                Jugador1.puntos += 0;
+            Turno(Jugador1, rondas);
             Console.WriteLine($"== Turno de {Jugador2.Nombre} ==");
-            if (Turno(Jugador2, rondas) == false)
-                Jugador1.puntos += 0;
+            Turno(Jugador2, rondas);
             Console.WriteLine("==Comparando puntos==");
             Console.WriteLine($"{Jugador1.Nombre}:" +
                 $"\n{Jugador1.MazoPropioCriatura[rondas].Nombre} - ATK {Jugador1.ataque_total} & DEF {Jugador1.defensa_total}");
@@ -158,21 +156,21 @@ namespace CardBattle
 
 
             //Tirar dado para verificar si puede seguir
-            int tiro_dado = dado.Next(0,6);
+            int tiro_dado = dado.TirarDado();
             //Si el numero de nivel es menor que el dado, termina su turno
             if (jugadorActual.MazoPropioCriatura[i].NivelEvolucion <= tiro_dado)
             {
-                Console.WriteLine($"El resultado del dado es: {tiro_dado + 1}, podemos continuar!");
+                Console.WriteLine($"El resultado del dado es: {tiro_dado}, podemos continuar!");
                 Console.WriteLine($"Presiona para volver a lanzar el dado...");
                 Console.ReadKey();
                 //Tirar dado para verificar si se puede usar cristal
-                int dadoElemento = dado.Next(0, 6);
-                if (dadoElemento == 5)
-                    dadoElemento = 0;
+                int dadoElemento = dado.TirarDado();
+                if (dadoElemento == 6)
+                    dadoElemento = 1;
 
-                Console.WriteLine($"El resultado del dado es {dadoElemento + 1}");
+                Console.WriteLine($"El resultado del dado es {dadoElemento}");
 
-                checarCristal(jugadorActual.MazoPropioCriatura[i], jugadorActual.MazoPropioCristales[dadoElemento], jugadorActual);
+                checarCristal(jugadorActual.MazoPropioCriatura[i], jugadorActual.MazoPropioCristales[dadoElemento-1], jugadorActual);
                 Console.WriteLine("== FIN DEL TURNO==");
                 Console.WriteLine();
 
@@ -188,6 +186,11 @@ namespace CardBattle
 
             //Si NO se logró conseguir el mismo nivel del dado
             Console.WriteLine($"El resultado del dado es: {tiro_dado}, desafortunadamente no puedes continuar.");
+            jugadorActual.ataque_total = jugadorActual.MazoPropioCriatura[i].Ataque;
+            Console.WriteLine($"Ataque total: {jugadorActual.ataque_total}");
+            Console.WriteLine("-----------------");
+            jugadorActual.defensa_total = jugadorActual.MazoPropioCriatura[i].Defensa;
+            Console.WriteLine($"Defensa total: {jugadorActual.defensa_total}");
             Console.WriteLine("== FIN DEL TURNO==");
             Console.WriteLine();
             Console.ReadKey();
